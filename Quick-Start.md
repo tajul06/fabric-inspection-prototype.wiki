@@ -6,11 +6,11 @@ Get **Fabric Inspection Pipeline (`v2`)** running using the standalone desktop b
 
 Prebuilt `--onedir` bundles (`pywebview` with automatic system-browser fallback) are attached to GitHub Releases:
 
-- **Windows:** Download `FabricQC-win64.zip` (and `models.zip`), extract `models.zip` into `FabricQC/`, and run `FabricQC\FabricQC.exe`.
+- **Windows:** Download `FabricQC-win64.zip` and `FabricQC-models.zip`, extract `FabricQC-models.zip` into `FabricQC/`, and run `FabricQC\FabricQC.exe`.
 - **Linux:**
   ```bash
   tar -xzf FabricQC-linux-x64.tar.gz
-  unzip models.zip -d FabricQC/
+  unzip FabricQC-models.zip -d FabricQC/
   cd FabricQC && ./run.sh
   ```
 

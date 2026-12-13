@@ -2,7 +2,7 @@
 
 ## 1. Missing ONNX Models or `.npz` Memory Banks
 - **Symptom:** Startup logs `ONNX model file not found` or `SharedPatchCoreRunner` falls back / fails.
-- **Fix:** Extract `models.zip` from the GitHub Release so `models/onnx/*.onnx` and `models/banks/*.npz` exist at the repo root (or inside `FabricQC/` for desktop bundles). You can also re-export/extract them with:
+- **Fix:** Extract `FabricQC-models.zip` from the GitHub Release so `models/onnx/*.onnx` and `models/banks/*.npz` exist at the repo root (or inside `FabricQC/` for desktop bundles). You can also re-export/extract them with:
   ```powershell
   .venv\Scripts\python.exe scripts/export_anomalib_wrn50_backbone.py
   .venv\Scripts\python.exe scripts/extract_ckpt_banks.py --ckpt path\to\model.ckpt --pattern woven_new --output-dir models/banks

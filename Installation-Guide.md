@@ -17,7 +17,7 @@ uv pip install --python .venv\Scripts\python.exe -r requirements.txt
 
 ## Model Weights & Memory Banks
 
-`.onnx` weights and `.npz` banks are not stored in Git. Download `models.zip` from the GitHub Release and extract it at the repository root (or inside `FabricQC/` for desktop bundles):
+`.onnx` weights and `.npz` banks are not stored in Git. Download `FabricQC-models.zip` from the GitHub Release and extract it at the repository root (or inside `FabricQC/` for desktop bundles):
 
 - `models/onnx/` — Shared WRN50 backbone (`patchcore_backbone_wrn50.onnx`), fabric/pattern classifiers, and ProtoNet backbones + `*_classes.json`.
 - `models/banks/` — Extracted `float16` `.npz` per-pattern 9-NN memory banks (`<pattern_id>.npz`).
