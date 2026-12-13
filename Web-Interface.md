@@ -1,6 +1,6 @@
 # Web Interface (Offline ISA-101 HMI)
 
-Fabric-QC `v2` uses a single-page offline ISA-101 HMI (`app/templates/index.html`, `app/static/css/hmi.css`) with zero external CDNs (vendored Alpine.js and Tailwind assets live under `app/static/vendor/`).
+Fabric Inspection Pipeline `v2` uses a single-page offline ISA-101 HMI (`app/templates/index.html`, `app/static/css/hmi.css`) with zero external CDNs (vendored Alpine.js and Tailwind assets live under `app/static/vendor/`).
 
 ## Workspaces
 

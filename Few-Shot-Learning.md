@@ -1,6 +1,6 @@
 # Few-Shot Learning (WinCLIP & HITL ProtoNet)
 
-Fabric-QC `v2` combines two few-shot mechanisms so operators can inspect unseen fabric patterns and refine defect class boundaries without retraining:
+Fabric Inspection Pipeline `v2` combines two few-shot mechanisms so operators can inspect unseen fabric patterns and refine defect class boundaries without retraining:
 
 ## 1. WinCLIP (`unknown` Pattern Mode)
 

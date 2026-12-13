@@ -1,6 +1,6 @@
-# Fabric-QC Wiki
+# Fabric Inspection Pipeline Wiki
 
-Welcome to the **Fabric-QC (`v2`)** documentation — an offline automated textile defect inspection system with shared ONNX PatchCore inference, two-stage hysteresis + per-box ProtoNet classification, ASTM D5430 4-point grading, Docker support, and standalone Windows/Linux desktop bundles.
+Welcome to the **Fabric Inspection Pipeline (`v2`)** documentation — an offline automated textile defect inspection system with shared ONNX PatchCore inference, two-stage hysteresis + per-box ProtoNet classification, ASTM D5430 4-point grading, Docker support, and standalone Windows/Linux desktop bundles.
 
 ## Pages
 

@@ -1,6 +1,6 @@
 # Quick Start
 
-Get **Fabric-QC (`v2`)** running using the standalone desktop bundle, Docker Compose, or a local `.venv`.
+Get **Fabric Inspection Pipeline (`v2`)** running using the standalone desktop bundle, Docker Compose, or a local `.venv`.
 
 ## 1. Download & Run (Standalone Desktop Bundle)
 
